@@ -1,0 +1,6 @@
+Order_ID,Transport_Mode,Weight_Raw,Unit,Distance_km,Weight_Tonne,Emission_Factor,CO2_Emissions_kg
+TX-1001,Heavy_Truck,5000,Kg,120.0,5.0,0.1054,63.239999999999995
+TX-1002,Rail,15000,Lbs,350.0,6.80388,0.0127,30.243246600000003
+TX-1003,Ocean_Freighter,20,Tonne,5000.0,0.02,0.0084,0.84
+TX-1004,Heavy_Truck,8000,lbs,350.0,3.628736,0.1054,133.86407104
+TX-1005,Unknown_Van,3000,kg,350.0,3.0,0.2,210.0

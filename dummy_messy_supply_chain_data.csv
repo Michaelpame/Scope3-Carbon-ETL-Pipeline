@@ -1,0 +1,6 @@
+Order_ID,Transport_Mode,Weight_Raw,Unit,Distance_km
+TX-1001,Heavy_Truck,5000,Kg,120
+TX-1002,Rail,15000,Lbs,
+TX-1003,Ocean_Freighter,20,Tonne,5000
+TX-1004,Heavy_Truck,8000,lbs,350
+TX-1005,Unknown_Van,3000,kg,

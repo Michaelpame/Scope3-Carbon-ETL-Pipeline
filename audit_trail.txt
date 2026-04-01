@@ -1,0 +1,3 @@
+[2026-03-31 10:58:15] AUDIT: Completed weight normalization: Converted all units to metric Tonnes.
+[2026-03-31 10:58:15] AUDIT: Imputed 1800 missing distances with median value: 2517.34 km.
+[2026-03-31 10:58:15] AUDIT: Calculated Scope 3 emissions using Distance-based method.
